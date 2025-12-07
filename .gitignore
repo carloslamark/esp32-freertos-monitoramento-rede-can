@@ -1,0 +1,15 @@
+build/
+
+.vscode/
+.clangd
+*.code-workspace
+
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+
+.DS_Store
+Thumbs.db
+
+managed_components/
+dependencies.lock
